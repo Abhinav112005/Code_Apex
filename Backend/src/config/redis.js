@@ -18,14 +18,20 @@
 
 // module.exports=redisClient;
 
+
+
+
+
+
+
 const redis=require('redis');
 
 const redisClient = redis.createClient({
     username: 'default',
     password: process.env.REDIS_PASS,
     socket: {
-        host: 'redis-11612.c114.us-east-1-4.ec2.redns.redis-cloud.com',
-        port: 11612
+        host: 'redis-18441.c258.us-east-1-4.ec2.redns.redis-cloud.com',
+        port: 18441
     }
 });
 

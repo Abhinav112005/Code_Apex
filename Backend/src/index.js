@@ -59,9 +59,12 @@ app.use('/submission',submitRouter);
 app.use('/ai',aiRouter);
 
 const InitalizeConnection = async ()=>{
+  console.log("hyy");
     try{
 
         await Promise.all([main(),redisClient.connect()]);
+        console.log(process.env.DB_CONNECT_STRING);
+        console.log("abhinav");
         console.log("DB Connected");
         //dono db connect karne ke baaad hi server run karayenge
         
@@ -71,8 +74,7 @@ const InitalizeConnection = async ()=>{
 
     }
     catch(err){
-     
-        console.log("Error: "+err);
+     console.log("Error: "+err);
     }
 }
 
